@@ -524,7 +524,8 @@ function App() {
         path="/"
         element={<HomePage restaurantSettings={restaurantSettings} />}
       />
-      <Route path="/admin-login" element={<AdminLogin />} />
+     <Route path="/velora-control" element={<AdminLogin />} />
+<Route path="/admin-login" element={<AdminLogin />} />
       <Route path="/admin" element={<AdminDashboard />} />
       <Route path="/menu" element={<MenuPage />} />
     </Routes>
